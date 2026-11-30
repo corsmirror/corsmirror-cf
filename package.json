@@ -23,7 +23,7 @@
     "@commitlint/cli": "21.2.4",
     "@commitlint/config-conventional": "21.2.4",
     "@eslint/js": "10.0.1",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "cypress": "16.4.0",
     "cypress-cucumber-steps": "4.0.0",
     "eslint": "10.16.0",
