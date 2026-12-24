@@ -34,7 +34,7 @@
     "lint-staged": "17.7.1",
     "marked": "18.4.2",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.76.0",
+    "typescript-eslint": "8.77.0",
     "wrangler": "4.176.1"
   },
   "private": true,
