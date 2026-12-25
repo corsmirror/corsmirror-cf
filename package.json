@@ -32,7 +32,7 @@
     "eslint-plugin-tsdoc": "0.5.4",
     "husky": "9.1.7",
     "lint-staged": "17.7.1",
-    "marked": "18.4.2",
+    "marked": "18.4.4",
     "typescript": "6.0.3",
     "typescript-eslint": "8.77.0",
     "wrangler": "4.177.0"
