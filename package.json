@@ -35,7 +35,7 @@
     "marked": "18.4.2",
     "typescript": "6.0.3",
     "typescript-eslint": "8.77.0",
-    "wrangler": "4.176.1"
+    "wrangler": "4.177.0"
   },
   "private": true,
   "license": "MIT"
