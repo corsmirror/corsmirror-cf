@@ -1,5 +1,6 @@
-import { BAD_REQUEST } from 'costatus';
+import { BAD_REQUEST, FORBIDDEN } from 'costatus';
 
+import { isDomainBlocked } from './blocklist';
 import { CORS_HEADERS } from './constants';
 
 /**
@@ -26,6 +27,12 @@ export const onRequest: PagesFunction = async (context) => {
   } catch {
     return new Response('Invalid URL string.', {
       status: BAD_REQUEST,
+    });
+  }
+
+  if (isDomainBlocked(targetUrl.hostname)) {
+    return new Response('Domain is blocked.', {
+      status: FORBIDDEN,
     });
   }
 
