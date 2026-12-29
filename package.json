@@ -17,7 +17,7 @@
   "devDependencies": {
     "@badeball/cypress-cucumber-preprocessor": "28.0.1",
     "@bahmutov/cypress-esbuild-preprocessor": "2.2.8",
-    "@cloudflare/workers-types": "5.20261223.1",
+    "@cloudflare/workers-types": "5.20261225.1",
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "10.0.1",
@@ -30,9 +30,9 @@
     "eslint-plugin-tsdoc": "0.5.4",
     "husky": "9.1.7",
     "lint-staged": "17.7.1",
-    "marked": "18.4.4",
+    "marked": "18.4.5",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.77.0",
+    "typescript-eslint": "8.79.0",
     "wrangler": "4.177.0"
   },
   "private": true
