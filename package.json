@@ -1,8 +1,6 @@
 {
   "name": "corsmirror-cf",
   "version": "1.0.8",
-  "description": "CORSmirror Cloudflare",
-  "author": "Mark <mark@remarkablemark.org>",
   "scripts": {
     "build": "bash scripts/build.sh",
     "clean": "rm -rf coverage dist",
@@ -37,6 +35,5 @@
     "typescript-eslint": "8.77.0",
     "wrangler": "4.177.0"
   },
-  "private": true,
-  "license": "MIT"
+  "private": true
 }
