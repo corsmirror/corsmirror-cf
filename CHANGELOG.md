@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.0](https://github.com/corsmirror/corsmirror-cf/compare/v1.0.8...v1.1.0) (2026-12-29)
+
+
+### Features
+
+* **functions:** add domain blocklisting ([#1571](https://github.com/corsmirror/corsmirror-cf/issues/1571)) ([557995e](https://github.com/corsmirror/corsmirror-cf/commit/557995e718f40d1afa50e5463d59aa827ec20d33))
+
 ## [1.0.8](https://github.com/corsmirror/corsmirror-cf/compare/v1.0.7...v1.0.8) (2026-05-31)
 
 ### Bug Fixes
