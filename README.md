@@ -4,6 +4,10 @@
   </a>
 </p>
 
+[![latest release](https://img.shields.io/github/v/release/corsmirror/corsmirror-cf)](https://github.com/corsmirror/corsmirror-cf/releases/latest)
+[![build](https://github.com/corsmirror/corsmirror-cf/actions/workflows/build.yml/badge.svg)](https://github.com/corsmirror/corsmirror-cf/actions/workflows/build.yml)
+[![codecov](https://codecov.io/gh/corsmirror/corsmirror-cf/graph/badge.svg?token=JW9M6WVJTE)](https://codecov.io/gh/corsmirror/corsmirror-cf)
+
 CORSmirror is a RESTful API that provides a proxy to URLs with [CORS](https://developer.mozilla.org/docs/Web/HTTP/CORS) enabled.
 
 Built with:
