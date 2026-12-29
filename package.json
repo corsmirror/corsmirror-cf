@@ -9,7 +9,9 @@
     "lint:fix": "npm run lint -- --fix",
     "lint:tsc": "tsc --noEmit",
     "prepare": "husky",
-    "start": "npm run build && wrangler pages dev dist"
+    "start": "npm run build && wrangler pages dev dist",
+    "test": "vitest run --coverage",
+    "test:watch": "vitest"
   },
   "dependencies": {
     "costatus": "1.0.4"
@@ -17,11 +19,12 @@
   "devDependencies": {
     "@badeball/cypress-cucumber-preprocessor": "28.0.1",
     "@bahmutov/cypress-esbuild-preprocessor": "2.2.8",
-    "@cloudflare/workers-types": "5.20261225.1",
+    "@cloudflare/workers-types": "5.20261227.1",
     "@commitlint/cli": "21.3.0",
     "@commitlint/config-conventional": "21.3.0",
     "@eslint/js": "10.0.1",
     "@types/node": "26.6.12",
+    "@vitest/coverage-v8": "5.1.2",
     "cypress": "16.7.0",
     "cypress-cucumber-steps": "4.0.0",
     "eslint": "10.17.0",
@@ -33,6 +36,7 @@
     "marked": "18.4.5",
     "typescript": "6.0.3",
     "typescript-eslint": "8.79.0",
+    "vitest": "5.1.2",
     "wrangler": "4.177.0"
   },
   "private": true

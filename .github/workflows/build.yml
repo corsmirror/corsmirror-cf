@@ -31,3 +31,11 @@ jobs:
 
       - name: Check type
         run: npm run lint:tsc
+
+      - name: Test
+        run: npm test
+
+      - name: Upload coverage reports to Codecov
+        uses: codecov/codecov-action@v7
+        with:
+          token: ${{ secrets.CODECOV_TOKEN }}

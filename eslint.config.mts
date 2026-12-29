@@ -39,7 +39,12 @@ export default defineConfig([
   },
 
   {
-    files: ['functions/**/*.ts', 'cypress/**/*.ts', 'cypress.config.ts'],
+    files: [
+      'functions/**/*.ts',
+      'cypress/**/*.ts',
+      'cypress.config.ts',
+      'tests/**/*.ts',
+    ],
 
     extends: [
       js.configs.recommended,
@@ -49,7 +54,11 @@ export default defineConfig([
 
     languageOptions: {
       parserOptions: {
-        project: ['cypress/tsconfig.json', 'functions/tsconfig.json'],
+        project: [
+          'cypress/tsconfig.json',
+          'functions/tsconfig.json',
+          'tests/tsconfig.json',
+        ],
         tsconfigRootDir: import.meta.dirname,
       },
     },
